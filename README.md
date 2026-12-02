@@ -1,10 +1,10 @@
- <div align="center">
+<div align="center">
 
 # Suvrat Joshi
 
-### AI/ML Engineering · NLP & Transformers · Applied Machine Learning
+### Computer Science Engineering · AI/ML Specialization · NLP & Intelligent Systems
 
-*Building intelligent systems at the intersection of research, deep learning, and software engineering.*
+*Building intelligent systems at the intersection of computer science, machine learning, and software engineering.*
 
 <br>
 
@@ -21,35 +21,35 @@
 <br><br>
 
 <img src="https://img.shields.io/badge/FOCUS-MACHINE%20LEARNING-10B981?style=flat-square&labelColor=111827" alt="Machine Learning"/>
-<img src="https://img.shields.io/badge/RESEARCH-MULTILINGUAL%20NLP-38BDF8?style=flat-square&labelColor=111827" alt="Multilingual NLP"/>
+<img src="https://img.shields.io/badge/RESEARCH-NLP%20%26%20REPRESENTATION%20LEARNING-38BDF8?style=flat-square&labelColor=111827" alt="NLP and Representation Learning"/>
 <img src="https://img.shields.io/badge/BUILDING-END--TO--END%20AI-8B5CF6?style=flat-square&labelColor=111827" alt="End-to-End AI"/>
 
 </div>
 
 ---
 
-## About Me
+## ◈ About Me
 
-I'm a **B.Tech Computer Science Engineering (Hons.) — Artificial Intelligence & Machine Learning** student at the **University of Petroleum & Energy Studies (UPES)**.
+I'm a **B.Tech Computer Science Engineering (Hons.)** student at the **University of Petroleum & Energy Studies (UPES)**, specializing in **Artificial Intelligence & Machine Learning**.
 
-My primary interest lies in developing machine learning systems that extend beyond model training into **research-backed, deployable applications**.
+My primary interest lies in developing intelligent software systems that extend beyond model training into **research-backed, deployable applications**.
 
-I work across the complete ML lifecycle — dataset preparation, representation learning, experimentation, model evaluation, inference integration, and interactive application development.
+I work across the complete ML lifecycle — **dataset preparation, representation learning, experimentation, model evaluation, inference integration, and interactive application development**.
 
 My interests include:
 
-- **Deep Learning & Neural Architectures** — Representation learning, transformer adaptation, and model optimization.
-- **Natural Language Processing** — Contextual embeddings, multilingual understanding, semantic retrieval, and language models.
-- **Graph Learning & Football Intelligence** — Tactical relationships, passing networks, and graph-based modeling.
-- **Recommendation Systems** — Collaborative signals, semantic similarity, and personalized ranking.
-- **Computer Vision** — Transfer learning, visual classification, and applied image understanding.
-- **Applied AI Research** — Reproducible experiments, rigorous evaluation, and full-stack ML integration.
+- **Deep Learning & Neural Architectures** — representation learning, transformer adaptation, and model optimization.
+- **Natural Language Processing** — contextual embeddings, multilingual understanding, semantic retrieval, and language models.
+- **Recommendation Systems** — collaborative filtering, semantic similarity, content augmentation, and personalized ranking.
+- **Graph Learning & Football Intelligence** — tactical relationships, passing networks, and graph-based modeling.
+- **Computer Vision** — transfer learning, visual classification, and applied image understanding.
+- **Applied AI Research** — reproducible experimentation, rigorous evaluation, and full-stack ML integration.
 
-Currently developing **SquadSync** and **Contexta**, two research-oriented systems exploring football intelligence and multilingual language understanding.
+Currently developing **SquadSync**, **Contexta**, and **LyricLens** — research-oriented systems spanning football intelligence, multilingual language understanding, semantic retrieval, and recommendation systems.
 
 ---
 
-## Technical Arsenal
+## ⚙ Technical Arsenal
 
 <div align="center">
 
@@ -93,7 +93,7 @@ Currently developing **SquadSync** and **Contexta**, two research-oriented syste
 
 ---
 
-## Featured Projects
+# ◇ Featured Projects
 
 *Research-oriented applications combining machine learning, experimentation, and practical engineering.*
 
@@ -105,7 +105,7 @@ Currently developing **SquadSync** and **Contexta**, two research-oriented syste
 
 **Football Tactical Intelligence & Analytics Platform**
 
-A football analytics platform investigating player performance, positional roles, passing networks, and tactical relationships using event data and graph-based modeling.
+A football analytics platform investigating **player performance, positional roles, passing networks, and tactical relationships** using event data and graph-based modeling.
 
 Provides dedicated **Fan and Coach workflows** for exploring football intelligence through interactive analytics.
 
@@ -134,7 +134,7 @@ An integrated multilingual NLP research platform combining **hybrid word sense d
 
 Features a Spotify-inspired **React + TypeScript research interface** connected to a FastAPI inference backend.
 
-The system integrates XLM-RoBERTa LoRA, interpretable lexical rules, character-level TF-IDF classification, and fine-tuned MarianMT.
+The system integrates **XLM-RoBERTa LoRA, interpretable lexical rules, character-level TF-IDF classification, and fine-tuned MarianMT**.
 
 **Technical Focus**
 
@@ -152,10 +152,55 @@ The system integrates XLM-RoBERTa LoRA, interpretable lexical rules, character-l
 
 </td>
 </tr>
+</table>
+
+---
+
+### 03 / LyricLens
+
+#### Model Driven Content-Augmentation with Collaborative Filtering for Music Recommendation
+
+LyricLens is a **hybrid music recommendation and discovery system** combining collaborative filtering with semantic lyric representations, content augmentation, and cross-genre representation learning.
+
+Rather than treating genre as a hard recommendation boundary, LyricLens models both **listener behaviour and lyrical meaning** to uncover relationships between songs across musical categories.
+
+The platform supports **natural-language lyrical search, mood and theme exploration, seed-based personalization, cold-start discovery, recommendation explanations, and cross-genre recommendations** through its *Beyond Genres* discovery system.
+
+**Technical Focus**
+
+`ALS` `Sentence-BERT` `Contrastive Learning` `NLP` `FastAPI` `React` `TypeScript`
+
+| System | Scale |
+|---|---:|
+| **Catalogue** | 59,959 songs |
+| **Genres** | 16 |
+| **Collaborative cohort** | 7,362 users |
+| **Cold-start songs** | 13,983 |
+| **Semantic representation** | 384 dimensions |
+| **Collaborative factors** | 128 dimensions |
+| **Cross-genre representation** | 128 dimensions |
+
+**Evaluation:** Held-out Recall@10/20/100 · NDCG@10 · contrastive representation validation · backend regression testing.
+
+**Architecture:** React + TypeScript → FastAPI → ALS + Sentence-BERT + Cross-Genre Representation Learning.
+
+<br>
+
+<a href="https://github.com/SuvratJoshi2275/LyricLens">
+<img src="https://img.shields.io/badge/Explore%20LyricLens-1DB954?style=for-the-badge&logo=github&logoColor=black" alt="LyricLens Repository"/>
+</a>
+
+<br><br>
+
+> **Beyond Genres:** discover songs connected by lyrical meaning and emotional affinity rather than genre labels alone.
+
+---
+
+<table>
 <tr>
 <td width="50%" valign="top">
 
-### 03 / Mental Health Text Classification
+### 04 / Mental Health Text Classification
 
 **Transformer-Based NLP · IBM Internship**
 
@@ -174,32 +219,6 @@ Fine-tuned **DistilBERT** for multi-class classification, integrating preprocess
 </td>
 <td width="50%" valign="top">
 
-### 04 / LyricLens
-
-**Hybrid Music Recommendation System**
-
-A hybrid recommendation architecture combining collaborative signals with semantic lyric representations.
-
-Uses **PyTorch and Sentence-BERT** for trainable representation learning, semantic retrieval, and personalized music ranking.
-
-**Technical Focus**
-
-`PyTorch` `Sentence-BERT` `NLP` `Embeddings`
-
-**Evaluation:** Recall@K and NDCG@K.
-
-**Research:** Hybrid representation learning and ranking-based recommendation.
-
-<br>
-
-<a href="https://github.com/SuvratJoshi2275/LyricLens">
-<img src="https://img.shields.io/badge/Explore%20LyricLens-18181B?style=for-the-badge&logo=github&logoColor=white" alt="LyricLens Repository"/>
-</a>
-
-</td>
-</tr>
-</table>
-
 ### 05 / Chicken Disease Classification
 
 **Computer Vision · Transfer Learning**
@@ -208,15 +227,23 @@ An image classification system built using **MobileNetV2 transfer learning** to 
 
 Trained using more than **8,000 augmented images**, with approximately **92% reported classification accuracy**.
 
+**Technical Focus**
+
 `TensorFlow` `Keras` `MobileNetV2` `Computer Vision`
+
+<br>
 
 <a href="https://github.com/SuvratJoshi2275/Chicken-Disease-Image-classification">
 <img src="https://img.shields.io/badge/Explore%20Project-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Chicken Disease Classification Repository"/>
 </a>
 
+</td>
+</tr>
+</table>
+
 ---
 
-## Professional Experience
+## ▣ Professional Experience
 
 <table>
 <tr>
@@ -253,18 +280,18 @@ Trained using more than **8,000 augmented images**, with approximately **92% rep
 
 ---
 
-## Education
+## ◉ Education
 
 **University of Petroleum & Energy Studies (UPES)**
 
-B.Tech Computer Science Engineering (Hons.)  
-**Specialization: Artificial Intelligence & Machine Learning**
+**B.Tech Computer Science Engineering (Hons.)**  
+Specialization: **Artificial Intelligence & Machine Learning**
 
 Additional exploratory coursework in Aerospace Engineering.
 
 ---
 
-## GitHub Analytics
+## ◫ GitHub Analytics
 
 <div align="center">
 
@@ -280,11 +307,11 @@ Additional exploratory coursework in Aerospace Engineering.
 
 ---
 
-## Let's Connect
+## ↗ Let's Connect
 
-I'm interested in **AI/ML engineering, NLP research, deep learning, applied machine learning, and collaborative software development**.
+I'm interested in **computer science, AI/ML engineering, NLP research, deep learning, recommendation systems, applied machine learning, and collaborative software development**.
 
-Open to discussing research ideas, engineering collaborations, and interesting technical problems.
+Open to discussing **research ideas, engineering collaborations, and interesting technical problems**.
 
 <div align="center">
 
@@ -306,6 +333,6 @@ Open to discussing research ideas, engineering collaborations, and interesting t
 
 ### From research questions to working intelligent systems.
 
-*Learning representations. Understanding context. Engineering intelligence.*
+*Learning representations · Understanding context · Engineering intelligence*
 
-</div> 
+</div>
